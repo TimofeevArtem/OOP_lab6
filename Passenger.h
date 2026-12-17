@@ -15,8 +15,8 @@ public:
     Passenger& operator=(Passenger&& passenger) noexcept;
     ~Passenger() override;
 
-    std::string get_name() const;
-    std::string get_id() const;
+    std::string getName() const;
+    std::string getId() const;
 
     bool operator==(const Passenger& passenger) const;
 
@@ -25,4 +25,4 @@ public:
 private:
     std::string name_;
     std::string id_;
-}
+};

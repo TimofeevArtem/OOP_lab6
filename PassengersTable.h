@@ -1,8 +1,7 @@
 #include "Table.h"
-#include "memory"
-#include <utility>
-#include <string>
-#include <cstddef>
+#include <memory>
+#include <vector>
+#include <iostream>
 
 class Passenger;
 

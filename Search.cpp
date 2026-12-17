@@ -1,3 +1,3 @@
-#include "SearchService.h"
+#include "Search.h"
 
-SearchService::~SearchService() = default;
+Search::~Search() = default;

@@ -9,4 +9,4 @@ class Passenger;
 class Table{
 public:
     virtual ~Table();
-}
+};

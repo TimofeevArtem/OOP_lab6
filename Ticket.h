@@ -6,6 +6,7 @@
 
 class Passenger;
 class Flight;
+class Booking;
 
 class Ticket{
 public:

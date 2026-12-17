@@ -5,10 +5,10 @@
 class BookingsTable;
 class FlightsTable;
 
-class NameSearch : public SearchService{
+class NameSearch : public Search{
 public:
     NameSearch(const std::string& name);
-    std::vector<std::shared_ptr<Flight>> find(const FlightsTable& flightsTable, const BookingsTable& bookingsTable) const override;
+    std::vector<std::weak_ptr<Flight>> find(const FlightsTable& flightsTable, const BookingsTable& bookingsTable) const;
 private:
     std::string name_;
 };

@@ -3,9 +3,14 @@
 #include <string>
 #include <cstddef>
 #include <memory>
+#include <stdexcept>
 
 Booking::Booking(std::unique_ptr<Ticket> ticket){
+    if (!ticket || !ticket->isReserved()){
+        throw std::invalid_argument("Ticket is not reserved");
+    }
     ticket_ = std::move(ticket);
+
 }
 
 Booking::Booking(Booking&& booking) noexcept{
