@@ -1,0 +1,40 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/airport_tests.dir/link.d"
+  "CMakeFiles/airport_tests.dir/Booking.cpp.o"
+  "CMakeFiles/airport_tests.dir/Booking.cpp.o.d"
+  "CMakeFiles/airport_tests.dir/BookingsTable.cpp.o"
+  "CMakeFiles/airport_tests.dir/BookingsTable.cpp.o.d"
+  "CMakeFiles/airport_tests.dir/BusinessTicket.cpp.o"
+  "CMakeFiles/airport_tests.dir/BusinessTicket.cpp.o.d"
+  "CMakeFiles/airport_tests.dir/DirectionSearch.cpp.o"
+  "CMakeFiles/airport_tests.dir/DirectionSearch.cpp.o.d"
+  "CMakeFiles/airport_tests.dir/EconomyTicket.cpp.o"
+  "CMakeFiles/airport_tests.dir/EconomyTicket.cpp.o.d"
+  "CMakeFiles/airport_tests.dir/Entity.cpp.o"
+  "CMakeFiles/airport_tests.dir/Entity.cpp.o.d"
+  "CMakeFiles/airport_tests.dir/Flight.cpp.o"
+  "CMakeFiles/airport_tests.dir/Flight.cpp.o.d"
+  "CMakeFiles/airport_tests.dir/FlightsTable.cpp.o"
+  "CMakeFiles/airport_tests.dir/FlightsTable.cpp.o.d"
+  "CMakeFiles/airport_tests.dir/NameSearch.cpp.o"
+  "CMakeFiles/airport_tests.dir/NameSearch.cpp.o.d"
+  "CMakeFiles/airport_tests.dir/Passenger.cpp.o"
+  "CMakeFiles/airport_tests.dir/Passenger.cpp.o.d"
+  "CMakeFiles/airport_tests.dir/PassengersTable.cpp.o"
+  "CMakeFiles/airport_tests.dir/PassengersTable.cpp.o.d"
+  "CMakeFiles/airport_tests.dir/Search.cpp.o"
+  "CMakeFiles/airport_tests.dir/Search.cpp.o.d"
+  "CMakeFiles/airport_tests.dir/Table.cpp.o"
+  "CMakeFiles/airport_tests.dir/Table.cpp.o.d"
+  "CMakeFiles/airport_tests.dir/Ticket.cpp.o"
+  "CMakeFiles/airport_tests.dir/Ticket.cpp.o.d"
+  "CMakeFiles/airport_tests.dir/gtests.cpp.o"
+  "CMakeFiles/airport_tests.dir/gtests.cpp.o.d"
+  "airport_tests"
+  "airport_tests.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/airport_tests.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

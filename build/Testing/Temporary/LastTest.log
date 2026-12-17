@@ -1,0 +1,107 @@
+Start testing: Dec 17 12:06 UTC
+----------------------------------------------------------
+1/1 Testing: airport_tests
+1/1 Test: airport_tests
+Command: "/workspaces/cpp-2/OOP_lab6/build/airport_tests"
+Directory: /workspaces/cpp-2/OOP_lab6/build
+"airport_tests" start time: Dec 17 12:06 UTC
+Output:
+----------------------------------------------------------
+Running main() from ./googletest/src/gtest_main.cc
+[==========] Running 28 tests from 9 test suites.
+[----------] Global test environment set-up.
+[----------] 4 tests from PassengerTest
+[ RUN      ] PassengerTest.Constructor
+[       OK ] PassengerTest.Constructor (0 ms)
+[ RUN      ] PassengerTest.CopyConstructor
+[       OK ] PassengerTest.CopyConstructor (0 ms)
+[ RUN      ] PassengerTest.CopyAssignment
+[       OK ] PassengerTest.CopyAssignment (0 ms)
+[ RUN      ] PassengerTest.Equality
+[       OK ] PassengerTest.Equality (0 ms)
+[----------] 4 tests from PassengerTest (0 ms total)
+
+[----------] 3 tests from FlightTest
+[ RUN      ] FlightTest.Constructor
+[       OK ] FlightTest.Constructor (0 ms)
+[ RUN      ] FlightTest.CopyConstructor
+[       OK ] FlightTest.CopyConstructor (0 ms)
+[ RUN      ] FlightTest.Equality
+[       OK ] FlightTest.Equality (0 ms)
+[----------] 3 tests from FlightTest (0 ms total)
+
+[----------] 4 tests from TicketTest
+[ RUN      ] TicketTest.EconomyTicketClass
+[       OK ] TicketTest.EconomyTicketClass (0 ms)
+[ RUN      ] TicketTest.BusinessTicketClass
+[       OK ] TicketTest.BusinessTicketClass (0 ms)
+[ RUN      ] TicketTest.TicketInformation
+[       OK ] TicketTest.TicketInformation (0 ms)
+[ RUN      ] TicketTest.WeakPointers
+[       OK ] TicketTest.WeakPointers (0 ms)
+[----------] 4 tests from TicketTest (0 ms total)
+
+[----------] 3 tests from BookingTest
+[ RUN      ] BookingTest.Constructor
+[       OK ] BookingTest.Constructor (0 ms)
+[ RUN      ] BookingTest.UnreservedTicketThrows
+[       OK ] BookingTest.UnreservedTicketThrows (0 ms)
+[ RUN      ] BookingTest.MoveConstructor
+[       OK ] BookingTest.MoveConstructor (0 ms)
+[----------] 3 tests from BookingTest (0 ms total)
+
+[----------] 4 tests from PassengersTableTest
+[ RUN      ] PassengersTableTest.AddPassenger
+[       OK ] PassengersTableTest.AddPassenger (0 ms)
+[ RUN      ] PassengersTableTest.FindPassenger
+[       OK ] PassengersTableTest.FindPassenger (0 ms)
+[ RUN      ] PassengersTableTest.GetPassenger
+[       OK ] PassengersTableTest.GetPassenger (0 ms)
+[ RUN      ] PassengersTableTest.RemovePassenger
+[       OK ] PassengersTableTest.RemovePassenger (0 ms)
+[----------] 4 tests from PassengersTableTest (0 ms total)
+
+[----------] 4 tests from FlightsTableTest
+[ RUN      ] FlightsTableTest.AddFlight
+[       OK ] FlightsTableTest.AddFlight (0 ms)
+[ RUN      ] FlightsTableTest.FindFlight
+[       OK ] FlightsTableTest.FindFlight (0 ms)
+[ RUN      ] FlightsTableTest.GetFlight
+[       OK ] FlightsTableTest.GetFlight (0 ms)
+[ RUN      ] FlightsTableTest.RemoveFlight
+[       OK ] FlightsTableTest.RemoveFlight (0 ms)
+[----------] 4 tests from FlightsTableTest (0 ms total)
+
+[----------] 4 tests from BookingsTableTest
+[ RUN      ] BookingsTableTest.AddBooking
+[       OK ] BookingsTableTest.AddBooking (0 ms)
+[ RUN      ] BookingsTableTest.FindBooking
+[       OK ] BookingsTableTest.FindBooking (0 ms)
+[ RUN      ] BookingsTableTest.GetBooking
+[       OK ] BookingsTableTest.GetBooking (0 ms)
+[ RUN      ] BookingsTableTest.RemoveBooking
+[       OK ] BookingsTableTest.RemoveBooking (0 ms)
+[----------] 4 tests from BookingsTableTest (0 ms total)
+
+[----------] 1 test from DirectionSearchTest
+[ RUN      ] DirectionSearchTest.FindByDirection
+[       OK ] DirectionSearchTest.FindByDirection (0 ms)
+[----------] 1 test from DirectionSearchTest (0 ms total)
+
+[----------] 1 test from NameSearchTest
+[ RUN      ] NameSearchTest.FindByPassengerName
+[       OK ] NameSearchTest.FindByPassengerName (0 ms)
+[----------] 1 test from NameSearchTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 28 tests from 9 test suites ran. (0 ms total)
+[  PASSED  ] 28 tests.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"airport_tests" end time: Dec 17 12:06 UTC
+"airport_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 17 12:06 UTC

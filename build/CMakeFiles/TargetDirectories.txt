@@ -1,0 +1,5 @@
+/workspaces/cpp-2/OOP_lab6/build/CMakeFiles/main.dir
+/workspaces/cpp-2/OOP_lab6/build/CMakeFiles/airport_tests.dir
+/workspaces/cpp-2/OOP_lab6/build/CMakeFiles/test.dir
+/workspaces/cpp-2/OOP_lab6/build/CMakeFiles/edit_cache.dir
+/workspaces/cpp-2/OOP_lab6/build/CMakeFiles/rebuild_cache.dir

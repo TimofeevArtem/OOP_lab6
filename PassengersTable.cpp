@@ -19,7 +19,11 @@ PassengersTable& PassengersTable::operator=(PassengersTable&& passengersTable) n
 PassengersTable::~PassengersTable() = default;
 
 bool PassengersTable::add(const std::shared_ptr<Passenger>& passenger){
-    if (findPassenger(passenger)){
+    if (!passenger){
+        return false;
+    }
+
+    if (findPassenger(passenger) != -1){
         return false;
     }
 

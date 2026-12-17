@@ -76,8 +76,6 @@ int main(){
 
     std::cout << "Flights size: " << flightsTable.size() << '\n';
 
-    std::cout << "========== GET POINTERS ==========\n";
-
     std::shared_ptr<Passenger> pasPtr1 = passengersTable.get(0).lock();
     std::shared_ptr<Passenger> pasPtr2 = passengersTable.get(1).lock();
     std::shared_ptr<Passenger> pasPtr3 = passengersTable.get(2).lock();
