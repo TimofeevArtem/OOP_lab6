@@ -13,7 +13,6 @@ Flight::Flight(std::string airline, std::string number, std::string time, std::s
     from_ = from;
     to_ = to;
     seats_ = seats;
-    free_seats_ = seats;
 }
 
 Flight::Flight(const Flight& flight){
@@ -23,7 +22,6 @@ Flight::Flight(const Flight& flight){
     from_ = flight.from_;
     to_ = flight.to_;
     seats_ = flight.seats_;
-    free_seats_ = flight.free_seats_;
 }
 
 Flight::Flight(Flight&& flight) noexcept{
@@ -33,7 +31,6 @@ Flight::Flight(Flight&& flight) noexcept{
     from_ = std::move(flight.from_);
     to_ = std::move(flight.to_);
     seats_ = std::move(flight.seats_);
-    free_seats_ = std::move(flight.free_seats_);
 }
 
 Flight& Flight::operator=(const Flight& flight){
@@ -47,8 +44,6 @@ Flight& Flight::operator=(const Flight& flight){
     from_ = flight.from_;
     to_ = flight.to_;
     seats_ = flight.seats_;
-    free_seats_ = flight.free_seats_;
-
     return *this;
 }
 
@@ -63,8 +58,6 @@ Flight& Flight::operator=(Flight&& flight) noexcept{
     from_ = std::move(flight.from_);
     to_ = std::move(flight.to_);
     seats_ = std::move(flight.seats_);
-    free_seats_ = std::move(flight.free_seats_);
-
     return *this;
 }
 
@@ -104,7 +97,7 @@ std::ostream& operator<<(std::ostream& os, const Flight& flight){
     os << "Airline: " << flight.airline_ << '\n';
     os << "Number: " << flight.number_ << '\n';
     os << "Time: " << flight.time_ << '\n';
-    os << "From: " << flight.from_ '\n';
+    os << "From: " << flight.from_ << '\n';
     os << "To: " << flight.to_ << '\n';
     os << "Total seats: " << flight.seats_ << '\n';
     os <<  "__________________\n";

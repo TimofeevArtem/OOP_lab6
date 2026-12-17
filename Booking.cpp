@@ -1,9 +1,8 @@
 #include "Booking.h"
-#include <utility>
-#include <string>
-#include <cstddef>
-#include <memory>
-#include <stdexcept>
+#include "Ticket.h"
+#include "Flight.h"
+#include "Passenger.h"
+#include <iostream>
 
 Booking::Booking(std::unique_ptr<Ticket> ticket){
     if (!ticket || !ticket->isReserved()){
@@ -43,12 +42,24 @@ Ticket* Booking::getTicket(){
 }
 
 std::ostream& operator<<(std::ostream& os, const Booking& booking){
+    std::shared_ptr<Flight> flight = booking.ticket_->getFlight().lock();
+    std::shared_ptr<Passenger> passenger = booking.ticket_->getOwner().lock();
     os << "__________________\n";
     os << "Booking:\n";
-    os << "Flight: " << booking.ticket_->getFlight() << '\n'
+    if (flight){
+        os << "Flight: " << flight->getNumber() << '\n';
+    }
+    else{
+        os << "Flight: unknown\n";
+    }
     os << "From: " << booking.ticket_->getFrom() << '\n';
     os << "To: " << booking.ticket_->getTo() << '\n';
-    os << "Owner: " << booking.ticket_->getOwner() << '\n';
+    if (passenger){
+        os << "Owner: " << passenger->getName() << '\n';
+    }
+    else{
+        os << "Owner: unknown\n";
+    }
     os << "Ticket: " << booking.getTicketNumber() << '\n';
     os << "__________________\n";
     return os;

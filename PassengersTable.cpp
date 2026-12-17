@@ -48,7 +48,7 @@ int PassengersTable::findPassenger(const std::shared_ptr<Passenger>& passenger) 
 
 std::weak_ptr<Passenger> PassengersTable::get(std::size_t index) const{
     if (index >= passengers_.size()) {
-        return nullptr;
+        return {};
     }
     return passengers_[index];
 }

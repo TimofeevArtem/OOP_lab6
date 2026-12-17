@@ -32,7 +32,8 @@ std::vector<std::weak_ptr<Flight>> NameSearch::find(const FlightsTable& flightsT
         int alreadyExists = 0;
 
         for(std::size_t j = 0; j < result.size(); j++){
-            if (result[j] == flight){
+            std::shared_ptr<Flight> existing = result[j].lock();
+            if (existing == flight){
                 alreadyExists = 1;
                 break;
             }

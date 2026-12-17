@@ -92,18 +92,18 @@ int main(){
     EconomyTicket ticket3{"T003", flightPtr1, pasPtr3, 0};
     BusinessTicket ticket4{"T004", flightPtr3, pasPtr1, 0};
 
-    std::cout << "Ticket 1: " << ticket1->getTicketNumber() << '\n';
-    std::cout << "Class: " << ticket1->getClass() << '\n';
-    std::cout << "Reserved: " << ticket1->isReserved() << '\n';
-    std::cout << "From: " << ticket1->getFrom() << '\n';
-    std::cout << "To: " << ticket1->getTo() << '\n';
-    std::cout << "Ticket 2: " << ticket2->getTicketNumber() << '\n';
-    std::cout << "Class: " << ticket2->getClass() << '\n';
+    std::cout << "Ticket 1: " << ticket1.getTicketNumber() << '\n';
+    std::cout << "Class: " << ticket1.getClass() << '\n';
+    std::cout << "Reserved: " << ticket1.isReserved() << '\n';
+    std::cout << "From: " << ticket1.getFrom() << '\n';
+    std::cout << "To: " << ticket1.getTo() << '\n';
+    std::cout << "Ticket 2: " << ticket2.getTicketNumber() << '\n';
+    std::cout << "Class: " << ticket2.getClass() << '\n';
 
     std::cout << "========== BOOKINGS ==========\n";
 
     try{
-        Booking booking1(std::move(ticket1));
+        Booking booking1(std::make_unique<EconomyTicket>("T001", flightPtr1, pasPtr1, true));
         std::cout << "Booking 1 created\n";
         bookingsTable.add(std::make_shared<Booking>(std::move(booking1)));
     }
@@ -112,7 +112,7 @@ int main(){
     }
 
     try{
-        Booking booking2(std::move(ticket2));
+        Booking booking2(std::make_unique<BusinessTicket>("T002", flightPtr2, pasPtr2, true));
         std::cout << "Booking 2 created\n";
         bookingsTable.add(std::make_shared<Booking>(std::move(booking2)));
     }
@@ -121,7 +121,7 @@ int main(){
     }
 
     try{
-        Booking booking3(std::move(ticket3));
+        Booking booking3(std::make_unique<EconomyTicket>("T003", flightPtr1, pasPtr3, false));
         bookingsTable.add(std::make_shared<Booking>(std::move(booking3)));
     }
     catch (const std::invalid_argument& error){
@@ -129,7 +129,7 @@ int main(){
     }
 
     try{
-        Booking booking4(std::move(ticket4));
+        Booking booking4(std::make_unique<BusinessTicket>("T004", flightPtr3, pasPtr1, false));
         bookingsTable.add(std::make_shared<Booking>(std::move(booking4)));
     }
     catch (const std::invalid_argument& error){
@@ -150,11 +150,12 @@ int main(){
 
     NameSearch nameSearch("Ivan Ivanov");
 
-    std::vector<std::shared_ptr<Flight>> nameResults = nameSearch.find(flightsTable, bookingsTable);
+    std::vector<std::weak_ptr<Flight>> nameResults = nameSearch.find(flightsTable, bookingsTable);
 
-    for(std::size_t i = 0; i < nameResults.size(); i++){
-        if (nameResults[i]){
-            std::cout << i + 1 << ": " << *nameResults[i] << '\n';
+    for(std::size_t i = 0; i < nameResults.size(); ++i){
+        std::shared_ptr<Flight> flight = nameResults[i].lock();
+        if (flight){
+            std::cout << i + 1 << ": " << *flight << '\n';
         }
     }
 
@@ -162,11 +163,13 @@ int main(){
 
     DirectionSearch directionSearch("Moscow", "London");
 
-    std::vector<std::shared_ptr<Flight>> directionResults = directionSearch.find(flightsTable);
+    std::vector<std::weak_ptr<Flight>> directionResults = directionSearch.find(flightsTable);
 
-    for(std::size_t i = 0; i < directionResults.size(); i++){
-        if (directionResults[i]){
-            std::cout << i + 1 << ": " << *directionResults[i] << '\n';
+    for(std::size_t i = 0; i < directionResults.size(); ++i){
+        std::shared_ptr<Flight> flight = directionResults[i].lock();
+
+        if (flight){
+            std::cout << i + 1 << ": " << *flight << '\n';
         }
     }
 

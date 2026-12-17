@@ -21,7 +21,7 @@ public:
 
     virtual bool isReserved() const;
 
-private:
+protected:
     std::string ticketNumber_;
     std::weak_ptr<Flight> flight_;
     std::weak_ptr<Passenger> passenger_;

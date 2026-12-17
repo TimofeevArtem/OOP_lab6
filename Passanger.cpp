@@ -44,11 +44,11 @@ Passenger& Passenger::operator=(Passenger&& passenger) noexcept{
 
 Passenger::~Passenger() = default;
 
-std::string Passenger::get_name() const{
+std::string Passenger::getName() const{
     return name_;
 }
 
-std::string Passenger::get_id() const{
+std::string Passenger::getId() const{
     return id_;
 }
 

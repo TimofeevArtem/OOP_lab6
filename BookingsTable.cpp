@@ -35,7 +35,7 @@ bool BookingsTable::remove(std::size_t index){
     return true;
 }
 
-std::size_t BookingsTable::findBooking(const std::shared_ptr<Booking>& booking) const{
+int BookingsTable::findBooking(const std::shared_ptr<Booking>& booking) const{
     for(std::size_t i = 0; i < bookings_.size(); i++){
         if (bookings_[i] == booking){
             return i;
@@ -46,7 +46,7 @@ std::size_t BookingsTable::findBooking(const std::shared_ptr<Booking>& booking) 
 
 std::weak_ptr<Booking> BookingsTable::get(std::size_t index) const{
     if (index >= bookings_.size()){
-        return nullptr;
+        return {};
     }
     return bookings_[index];
 }

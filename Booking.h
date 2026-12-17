@@ -5,6 +5,10 @@
 #include <cstddef>
 #include <memory>
 
+class Ticket;
+class Flight;
+class Passenger;
+
 class Booking : public Entity{
 public:
     Booking(std::unique_ptr<Ticket> ticket);

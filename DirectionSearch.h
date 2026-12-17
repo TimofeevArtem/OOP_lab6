@@ -2,6 +2,8 @@
 #include "Search.h"
 #include <string>
 
+class Flight;
+
 class DirectionSearch : public Search{
 public:
     DirectionSearch(std::string from, std::string to);

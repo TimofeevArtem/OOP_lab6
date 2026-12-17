@@ -14,7 +14,7 @@ public:
 
     bool add(const std::shared_ptr<Passenger>& passenger);
     bool remove(std::size_t index);
-    bool findPassenger(const std::shared_ptr<Passenger>& passenger) const;
+    int findPassenger(const std::shared_ptr<Passenger>& passenger) const;
 
     std::weak_ptr<Passenger> get(std::size_t index) const;
     std::size_t size() const;

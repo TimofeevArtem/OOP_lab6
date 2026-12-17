@@ -2,6 +2,7 @@
 #include "Search.h"
 #include <string>
 
+class Flight;
 class BookingsTable;
 class FlightsTable;
 

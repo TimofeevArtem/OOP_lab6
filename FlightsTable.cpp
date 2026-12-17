@@ -46,7 +46,7 @@ int FlightsTable::findFlight(const std::shared_ptr<Flight>& flight) const{
 
 std::weak_ptr<Flight> FlightsTable::get(std::size_t index) const{
     if (index >= flights_.size()){
-        return nullptr;
+        return {};
     }
     return flights_[index];
 }
